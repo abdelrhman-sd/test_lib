@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.abdelrhman-sd</groupId>
+  <artifactId>test_lib</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+
+  <name>test_lib</name>
+  <description> Basic Desciption </description>
+  <url>https://github.com/abdelrhman-sd/test_lib</url>
+
+  <licenses>
+    <license>
+      <name>MIT license</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+
+  <developers>
+    <developer>
+      <name>Abdelrhman Saeed</name>
+      <email>abdelrhmansaeed001@gmail.com</email>
+    </developer>
+  </developers>
+
+  <scm>
+    <connection>scm:git:https://github.com/abdelrhman-sd/test_lib.git</connection>
+    <developerConnection>scm:git:https://github.com/abdelrhman-sd/test_lib.git</developerConnection>
+    <url>https://github.com/abdelrhman-sd/test_lib</url>
+  </scm>
+
+  <build>
+    <plugins>
+
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-source-plugin</artifactId>
+        <version>3.3.0</version>
+        <executtions>
+          <executtion>
+            <goals>
+              <goal>jar-no-fork</goal>
+            </goals>
+          </executtion>
+        </executtions>
+      </plugin>
+
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-javadoc-plugin</artifactId>
+        <version>3.6.3</version>
+        <executtions>
+          <executtion>
+            <goals>
+              <goal>jar</goal>
+            </goals>
+          </executtion>
+        </executtions>
+      </plugin>
+
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-gpg-plugin</artifactId>
+        <version>3.1.0</version>
+        <executtions>
+          <executtion>
+            <goals>
+              <goal>sign</goal>
+            </goals>
+          </executtion>
+        </executtions>
+      </plugin>
+
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>central-publishing-maven-plugin</artifactId>
+        <version>0.9.0</version>
+        <extensions>true</extensions>
+        <configuration>
+          <publishingServerId>central</publishingServerId>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+
+</project>
